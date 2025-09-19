@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zomato Frontend</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">zomato</div>
+            <div class="location-search">
+                <input type="text" placeholder="Search for location">
+                <input type="text" placeholder="Search for restaurant, cuisine or a dish">
+            </div>
+            <div class="auth-buttons">
+                <a href="#">Log in</a>
+                <a href="#">Sign up</a>
+            </div>
+        </header>
+
+        <div class="categories">
+            <div>
+                <img src="https://img.icons8.com/ios-filled/50/000000/dining-room.png" alt="Dining Out">
+                <p>Dining Out</p>
+            </div>
+            <div>
+                <img src="https://img.icons8.com/ios-filled/50/000000/delivery.png" alt="Delivery">
+                <p>Delivery</p>
+            </div>
+            <div>
+                <img src="https://img.icons8.com/ios-filled/50/000000/cocktail.png" alt="Nightlife">
+                <p>Nightlife</p>
+            </div>
+        </div>
+
+        <div class="collections">
+            <h2>Collections</h2>
+            <p>Explore curated lists of top restaurants, cafes, pubs, and bars in Delhi, based on trends</p>
+            <div class="collection-list">
+                <div class="collection-card">
+                    <img src="./middle images/img1.png" alt="Top Trending Spots">
+                    <h3>Top Trending Spots</h3>
+                    <span>29 Places</span>
+                </div>
+                <div class="collection-card">
+                    <img src="./middle images/img2.png" alt="Best Insta-worthy Places">
+                    <h3>Best Insta-worthy Places</h3>
+                    <span>28 Places</span>
+                </div>
+                <div class="collection-card">
+                    <img src="./middle images/img3.png" alt="Chinese New Year">
+                    <h3>Chinese New Year</h3>
+                    <span>13 Places</span>
+                </div>
+                <div class="collection-card">
+                    <img src="./middle images/img4.png" alt="Best Pubs & Bars">
+                    <h3>Best Pubs & Bars</h3>
+                    <span>36 Places</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ......................................... -->
+
+    <div id="head">
+        <button id="Filters">Filters</button>
+        <button id="Offers">Offers</button>
+        <button id="Rating">Rating 4.5+</button>
+        <button id="Alcohol">Serves Alcohol</button>
+        <button id="Open">Open Now</button>
+    </div>
+
+      <!-- Filter options popup -->
+      <div id="filterPopup" class="hidden">
+        <h3>Choose Filter</h3>
+        <div class="filterOption">
+            <input type="radio" id="sortByRating" name="filterOption" value="rating">
+            <label for="sortByRating">Sort by Rating</label>
+        </div>
+        <div class="filterOption">
+            <input type="radio" id="sortHighToLow" name="filterOption" value="highLow">
+            <label for="sortHighToLow">High to Low (Price)</label>
+        </div>
+        <div class="filterOption">
+            <input type="radio" id="costOption" name="filterOption" value="costLowHigh">
+            <label for="costOption">Low to High (Price)</label>
+        </div>
+        <div class="filterOption">
+            <input type="radio" id="distanceOption" name="filterOption" value="distance">
+            <label for="distanceOption">Distance</label>
+        </div>
+        <button id="applyFilter">Apply</button>
+        <button id="closeFilter">Close</button>
+       </div>
+     
+    <!-- insert all the cards here -->
+    <div id="root"></div>
+
+    <script src="./index.js"></script>
+</body>
+</html>
